@@ -1,0 +1,32 @@
+# Node / React / Vite
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Environment & Firebase private key
+.env
+.env.*
+!.env.example
+firebase-service-account.json
+*service-account*.json
+*firebase-adminsdk*.json
+serviceAccountKey.json
+
+# Java / Maven / Spring Boot
+target/
+*.jar
+*.war
+*.class
+
+# Runtime uploaded media
+uploads/
+media/
+
+# IDE & OS
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
